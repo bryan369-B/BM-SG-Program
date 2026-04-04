@@ -1,11 +1,9 @@
 # BM-SG Program: Bautista-Motivic Spectral Gap
 
-**Author:** Brayan Bautista Sánchez  
-**Institution:** GAEC Lab, Tecnológico de Estudios Superiores de Valle de Bravo (TESVB), Mexico.  
+**Author:** Brayan Bautista Sánchez    
 **Date:** Spring 2026  
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) 
-*(Note: DOI link will be updated upon final Zenodo release).*
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19411723.svg)](https://doi.org/10.5281/zenodo.19411723)
 
 ## Overview
 This repository contains the formal verification (Lean 4) and numerical analysis (Python) scripts backing the **Bautista-Motivic Spectral Gap (BM-SG) Program**. The BM-SG program is a four-paper framework that conditionally approaches the Riemann Hypothesis (for $T \ge 10$) via a Tannakian collapse mechanism using the Connes scaling operator $H_M$ and the Guth-Maynard zero-density estimate.
